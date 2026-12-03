@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172324">
+  <meta name="description" content="Kai Liu 的原子尺度材料模拟项目，包括机器学习原子间势、不确定性量化与固液界面分析。">
+  <title>Atomistic Space · Kai Liu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#projects">跳到研究项目</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./" lang="en"><i aria-hidden="true"></i>atomistic.space</a>
+      <nav aria-label="主导航"><a href="#projects">研究项目</a><a href="https://github.com/Kai-Liu-MSE">GitHub</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap cover">
+        <div class="intro">
+          <p class="byline" lang="en">Kai Liu <span>/</span> Materials Science</p>
+          <h1 lang="en">Atomistic<br><em>Space</em></h1>
+          <p class="lede">从原子间相互作用到固液界面，探索材料模拟中的模型、数据与分析方法。</p>
+        </div>
+        <figure>
+          <img width="800" height="580" src="lattice.webp" alt="体心立方晶格示意图，绿色原子标出其中一个晶胞的体心。">
+          <figcaption><span class="swatch"></span>体心立方晶格 <span lang="en">/ BCC</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="projects" class="wrap projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">研究项目</h2>
+      <article>
+        <div><p class="field">不确定性量化</p><h3><a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP">UQ-uMLIP</a></h3></div>
+        <p>通用机器学习原子间势的预测有多可靠？项目用 OMat24 数据比较模型集成的不确定性与实际误差，并提供纯钨和 MoNbTaW 合金的势函数。</p>
+      </article>
+      <article>
+        <div><p class="field">固液界面分析</p><h3><a href="https://github.com/Kai-Liu-MSE/interface-analyzer">interface-analyzer</a></h3></div>
+        <p>从分子动力学轨迹中识别固液界面，提取界面轮廓，再用毛细涨落法拟合其波动谱。支持 PTM、CSP 和 LOP 三种分析路径。</p>
+      </article>
+      <article>
+        <div><p class="field">原子间势开发</p><h3><a href="https://github.com/Kai-Liu-MSE/uf3_develop">uf3_develop</a></h3></div>
+        <p>面向表面能研究的 UF3 开发分支。在原有 B 样条势函数中引入局部原子密度，用 Python 和 ASE 测试环境依赖的相互作用项。</p>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap"><span>Kai Liu</span><a href="https://orcid.org/0000-0001-9443-689X">ORCID</a></footer>
+</body>
+</html>
