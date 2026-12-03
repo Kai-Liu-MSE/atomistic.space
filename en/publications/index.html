@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172324">
+    <meta name="description" content="Summaries of two papers in npj Computational Materials and selected publications on interface mechanics and atomistic simulation.">
+    <title>Publications · Kai Liu | Atomistic Space</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" hreflang="zh-CN" href="https://atomistic.space/publications/">
+    <link rel="alternate" hreflang="en" href="https://atomistic.space/en/publications/">
+    <script defer src="/language.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/en/" lang="en"><i aria-hidden="true"></i>atomistic.space</a>
+        <nav aria-label="Main navigation" lang="en">
+          <a href="/en/">Home</a>
+          <a href="/en/research/">Research</a>
+          <a href="/en/publications/" aria-current="page">Publications</a>
+          <a href="/en/potentials/">Potentials</a>
+          <a href="/en/databases/">Databases</a>
+          <a href="/en/about/">About</a>
+        </nav>
+        <a class="language-switch" href="/publications/" hreflang="zh-CN" lang="zh-CN">中文</a>
+      </div>
+    </header>
+    <main id="content">
+      <section class="page-head">
+        <div class="wrap">
+          <h1 lang="en">Publications</h1>
+          <p>Summaries of two papers in npj Computational Materials and selected publications on interface mechanics and atomistic simulation.</p>
+        </div>
+      </section>
+      <div class="wrap sections">
+        <article class="paper" id="cfm">
+          <p class="field">npj Computational Materials · 2026</p>
+          <h2>Which fluctuations give a reliable measure of interfacial stiffness?</h2>
+          <p class="citation" lang="en">Kai Liu, Douglas E. Spearot &amp; Damien Tourret. <cite>Reproducible capillary fluctuation analysis of solid-liquid interfaces for stiffness and anisotropy calculations.</cite></p>
+          <p>In simulations of pure aluminium, identifying solid and liquid atoms lets us trace the fluctuating boundary between the two phases. Its motion reveals the interfacial stiffness. Even when a linear fit to the fluctuation spectrum has an R² above 0.97, the choice of wavelengths can still bias the estimate.</p>
+          <p>We checked whether the simulation sampled long waves for long enough, whether short waves followed the continuum approximation, and how much the result varied between independent trajectories. In our aluminium tests, a ribbon about 24 Å thick reproduced the stiffness and anisotropy of a reference system about 86 Å thick. Comparing coexistence temperatures across crystal orientations provided a practical test for choosing the ribbon thickness.</p>
+          <div class="links">
+            <a href="https://doi.org/10.1038/s41524-026-02350-0">Journal article</a>
+            <a href="/en/databases/#al">Trajectories and stiffness tables</a>
+            <a href="https://github.com/Kai-Liu-MSE/interface-analyzer">Analysis code</a>
+          </div>
+        </article>
+        <article class="paper" id="uq">
+          <p class="field">npj Computational Materials · 12, 34 (2026)</p>
+          <h2>Can disagreement between potentials predict their errors?</h2>
+          <p class="citation" lang="en">Kai Liu, Zixiong Wei, Wei Gao, Poulumi Dey, Marcel H. F. Sluiter &amp; Fei Shuang. <cite>Heterogeneous ensemble enables a universal uncertainty metric for atomistic foundation models.</cite></p>
+          <p>We asked several pretrained universal interatomic potentials to predict properties of the same configurations and combined their disagreement into an uncertainty metric, U. On the OMat24 benchmark, the Spearman rank correlation between U and the observed prediction error reached 0.86. That ranking helps identify which configurations merit another calculation.</p>
+          <p>For pure tungsten, we retained density functional theory (DFT) labels for about 4% of the configurations and used predictions from universal potentials for the rest. On our tests, the resulting ACE potential approached the accuracy of one trained entirely on DFT labels. We also tested whether data distilled from universal potentials could train a potential for the multicomponent alloy MoNbTaW.</p>
+          <div class="links">
+            <a href="https://doi.org/10.1038/s41524-025-01905-x">Journal article</a>
+            <a href="/en/potentials/#w">Tungsten models and tests</a>
+            <a href="/en/databases/#omat">Benchmark data</a>
+          </div>
+        </article>
+        <section class="bibliography">
+          <h2>Other selected publications</h2>
+          <ul>
+            <li><a href="https://doi.org/10.1016/j.actamat.2025.121100">Plastic anisotropy in pearlite and the periodic bicrystal model</a><small>Acta Materialia · 2025</small></li>
+            <li><a href="https://doi.org/10.1016/j.actamat.2025.120772">Microstructural and mechanical anisotropy in pressure-assisted sintered copper nanoparticles</a><small>Acta Materialia · 2025 · Joint first author</small></li>
+            <li><a href="https://doi.org/10.1038/s41524-025-01599-1">Modelling extended defects in metals with active learning and automated configuration reconstruction</a><small>npj Computational Materials · 2025</small></li>
+            <li><a href="https://doi.org/10.1016/j.mtla.2024.102071">Incompatibility stress at inclined grain boundaries in cubic crystals under hydrostatic and uniaxial loading</a><small>Materialia · 2024</small></li>
+            <li><a href="https://doi.org/10.1016/j.scriptamat.2023.115570">Maximum incompatibility stress in an elastic bicrystal under uniaxial loading</a><small>Scripta Materialia · 2023</small></li>
+          </ul>
+          <div class="links">
+            <a href="https://scholar.google.com/citations?user=GaGeU0YAAAAJ">Full publication list on Google Scholar</a>
+            <a href="https://orcid.org/0000-0001-9443-689X">ORCID</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span lang="en">Kai Liu · Atomistic Space</span>
+      <a href="/en/about/#contact">Contact</a>
+    </footer>
+  </body>
+</html>

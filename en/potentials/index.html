@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172324">
+    <meta name="description" content="Choose a potential for your material, then try the tungsten validation notebook or the refractory-alloy diffusion example.">
+    <title>Potentials · Kai Liu | Atomistic Space</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" hreflang="zh-CN" href="https://atomistic.space/potentials/">
+    <link rel="alternate" hreflang="en" href="https://atomistic.space/en/potentials/">
+    <script defer src="/language.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/en/" lang="en"><i aria-hidden="true"></i>atomistic.space</a>
+        <nav aria-label="Main navigation" lang="en">
+          <a href="/en/">Home</a>
+          <a href="/en/research/">Research</a>
+          <a href="/en/publications/">Publications</a>
+          <a href="/en/potentials/" aria-current="page">Potentials</a>
+          <a href="/en/databases/">Databases</a>
+          <a href="/en/about/">About</a>
+        </nav>
+        <a class="language-switch" href="/potentials/" hreflang="zh-CN" lang="zh-CN">中文</a>
+      </div>
+    </header>
+    <main id="content">
+      <section class="page-head">
+        <div class="wrap">
+          <h1 lang="en">Potentials</h1>
+          <p>Choose a potential for your material, then try the tungsten validation notebook or the refractory-alloy diffusion example.</p>
+        </div>
+      </section>
+      <div class="wrap sections">
+        <article class="row" id="w">
+          <div>
+            <p class="field">W · ACE · YAML</p>
+            <h2>Tungsten potentials trained with mixed-accuracy labels</h2>
+          </div>
+          <div class="detail">
+            <p>These potentials use different mixtures of density functional theory (DFT) labels and predictions from universal potentials. The first digit in each filename identifies the training dataset. The last digit identifies an independent training run. Dataset 0 uses DFT labels throughout, while dataset 3 retains DFT labels for about 4% of configurations.</p>
+            <ol>
+              <li>Download the <code>Pure W</code> directory, keeping the <code>potentials/</code> and <code>Testset/</code> subdirectories in place.</li>
+              <li>From that directory, use an environment with ASE, PyACE and the other notebook dependencies to open <code>Test_W_ACE.ipynb</code>.</li>
+              <li>Run the notebook to compare energy and atomic force errors on the independent test set. Compare datasets 0 and 3 to see how reducing the share of DFT labels affects accuracy.</li>
+            </ol>
+            <div class="links">
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP/tree/main/Pure%20W/potentials">Browse tungsten potential files</a>
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP/blob/main/Pure%20W/Test_W_ACE.ipynb">Open the test notebook</a>
+            </div>
+          </div>
+        </article>
+        <article class="row" id="alloy">
+          <div>
+            <p class="field">Mo–Nb–Ta–W · ACE · YACE</p>
+            <h2>Diffusion in a refractory alloy</h2>
+          </div>
+          <div class="detail">
+            <p>The repository includes two sets of five independently trained potentials. One set uses DFT labels and the other uses labels distilled from universal potentials. The diffusion example includes the atomic configuration and a LAMMPS input file.</p>
+            <p>Download the MoNbTaW directory and run the example from there using a LAMMPS build with PACE support. To use the first DFT-trained potential, replace the pair_coeff line in in.diffuse with the line below. The element order matches the supplied configuration.</p>
+            <pre><code>pair_coeff * * DFT_dataset/0-DFT.yace Mo Nb Ta W</code></pre>
+            <p>Save the file and run <code>lmp -in in.diffuse</code>. To compare a distilled model, change the potential path to <code>uMLIP_dataset/0-uMLIP.yace</code>.</p>
+            <div class="links">
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP/tree/main/MoNbTaW">Get the models and configuration</a>
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP/blob/main/MoNbTaW/in.diffuse">View the diffusion input file</a>
+            </div>
+          </div>
+        </article>
+        <article class="row" id="uf3">
+          <div>
+            <p class="field">UF3 · Developer tools</p>
+            <h2>Local density extension</h2>
+          </div>
+          <div class="detail">
+            <p>This branch tests local density modulation of the two-body and three-body B-spline terms in UF3. The extended terms are evaluated through the Python/ASE calculator. The repository README links to the equations, fitting settings and ablation test designs.</p>
+            <div class="links">
+              <a href="https://github.com/Kai-Liu-MSE/uf3_develop">Development and usage notes</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span lang="en">Kai Liu · Atomistic Space</span>
+      <a href="/en/about/#contact">Contact</a>
+    </footer>
+  </body>
+</html>

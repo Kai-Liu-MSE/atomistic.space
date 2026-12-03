@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172324">
+    <meta name="description" content="Kai Liu’s research in computational materials science, interface mechanics, interatomic potentials and model reliability.">
+    <title>Kai Liu | Atomistic Space</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" hreflang="zh-CN" href="https://atomistic.space/">
+    <link rel="alternate" hreflang="en" href="https://atomistic.space/en/">
+    <script defer src="/language.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/en/" lang="en"><i aria-hidden="true"></i>atomistic.space</a>
+        <nav aria-label="Main navigation" lang="en">
+          <a href="/en/" aria-current="page">Home</a>
+          <a href="/en/research/">Research</a>
+          <a href="/en/publications/">Publications</a>
+          <a href="/en/potentials/">Potentials</a>
+          <a href="/en/databases/">Databases</a>
+          <a href="/en/about/">About</a>
+        </nav>
+        <a class="language-switch" href="/" hreflang="zh-CN" lang="zh-CN">中文</a>
+      </div>
+    </header>
+    <main id="content">
+      <section class="hero">
+        <div class="wrap cover">
+          <div>
+            <p class="byline">Kai Liu · Computational materials science</p>
+            <h1 lang="en">Kai <em>Liu</em></h1>
+            <p class="lede">I study how interfaces in crystals carry stress and deform plastically, and how reliably atomistic simulations capture those processes.</p>
+            <div class="links">
+              <a href="/en/research/">Explore my research</a>
+              <a href="/en/about/">Academic background</a>
+            </div>
+          </div>
+          <figure>
+            <img src="/lattice.webp" alt="Body-centred cubic lattice with the central atom of one unit cell highlighted in green" width="800" height="580">
+            <figcaption><span class="swatch"></span>Body-centred cubic lattice <span lang="en">/ BCC</span></figcaption>
+          </figure>
+        </div>
+      </section>
+      <div class="wrap sections">
+        <article class="row" id="approach">
+          <div>
+            <p class="field">Research approach</p>
+            <h2>Starting with a single interface</h2>
+          </div>
+          <div class="detail">
+            <p>Two grains under the same load can develop very different stresses at their interface depending on their orientations. I start with questions like this, use an analytical model to identify the mechanism, and test it against molecular dynamics simulations or experimental observations.</p>
+            <p>I also ask when a calculation deserves our confidence. For interatomic potentials, I compare what different models predict for the same atomic configuration. For solid–liquid interfaces, I examine how trajectory length, model thickness and the choice of interface detection method affect the measurement.</p>
+          </div>
+        </article>
+        <article class="row" id="projects">
+          <div>
+            <p class="field">Projects and tools</p>
+            <h2>Open research software</h2>
+          </div>
+          <div class="detail">
+            <p>Use UQ-uMLIP to measure disagreement between interatomic potentials, interface-analyzer to extract solid–liquid interfaces from simulation trajectories, and the UF3 development branch to test how local atomic density affects interactions.</p>
+            <div class="links">
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP">UQ-uMLIP</a>
+              <a href="https://github.com/Kai-Liu-MSE/interface-analyzer">interface-analyzer</a>
+              <a href="https://github.com/Kai-Liu-MSE/uf3_develop">uf3_develop</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span lang="en">Kai Liu · Atomistic Space</span>
+      <a href="/en/about/#contact">Contact</a>
+    </footer>
+  </body>
+</html>

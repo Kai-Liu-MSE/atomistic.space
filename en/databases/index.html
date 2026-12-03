@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172324">
+    <meta name="description" content="Open datasets for extracting materials properties, evaluating interatomic potentials and reproducing published results.">
+    <title>Databases · Kai Liu | Atomistic Space</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" hreflang="zh-CN" href="https://atomistic.space/databases/">
+    <link rel="alternate" hreflang="en" href="https://atomistic.space/en/databases/">
+    <script defer src="/language.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/en/" lang="en"><i aria-hidden="true"></i>atomistic.space</a>
+        <nav aria-label="Main navigation" lang="en">
+          <a href="/en/">Home</a>
+          <a href="/en/research/">Research</a>
+          <a href="/en/publications/">Publications</a>
+          <a href="/en/potentials/">Potentials</a>
+          <a href="/en/databases/" aria-current="page">Databases</a>
+          <a href="/en/about/">About</a>
+        </nav>
+        <a class="language-switch" href="/databases/" hreflang="zh-CN" lang="zh-CN">中文</a>
+      </div>
+    </header>
+    <main id="content">
+      <section class="page-head">
+        <div class="wrap">
+          <h1 lang="en">Databases</h1>
+          <p>Open datasets for extracting materials properties, evaluating interatomic potentials and reproducing published results.</p>
+        </div>
+      </section>
+      <div class="wrap sections">
+        <article class="row" id="al">
+          <div>
+            <p class="field">Pure aluminium · Interface properties and trajectories</p>
+            <h2>Solid–liquid interface fluctuation data</h2>
+          </div>
+          <div class="detail">
+            <p>The dataset covers 63 capillary fluctuation trajectories and 15 simulations of the pure liquid. For each interface trajectory, the archive includes input files, logs, five diagnostic snapshots and interface position fields. Use those fields to refit the fluctuation spectra, or read the interfacial stiffness and anisotropy parameters from the tables.</p>
+            <p>For stiffness estimates, start with <code>cfm_stiffness_group_summary.csv</code>. To compare independent trajectories, use <code>cfm_stiffness_by_replica.csv</code>. Before repeating the analysis, read <code>CFM_readme.md</code> and download <code>cfm.zip</code>.</p>
+            <div class="links">
+              <a href="https://doi.org/10.5281/zenodo.22097543">Data and file list on Zenodo</a>
+              <a href="/en/publications/#cfm">Paper and methods</a>
+            </div>
+          </div>
+        </article>
+        <article class="row" id="w">
+          <div>
+            <p class="field">Pure tungsten · Configurations, energies and forces</p>
+            <h2>DFT reference configurations and independent test set</h2>
+          </div>
+          <div class="detail">
+            <p>The file W_DFT.pckl.gzip in the pure tungsten directory contains atomic configurations, DFT energies and atomic forces. The independent test set covers grain boundaries, cracks and liquid structures, allowing comparisons between potentials trained with different reference labels.</p>
+            <div class="links">
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP/tree/main/Pure%20W">Reference data directory</a>
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP/tree/main/Pure%20W/Testset">Independent test set</a>
+              <a href="/en/potentials/#w">Reproduce the potential tests</a>
+            </div>
+          </div>
+        </article>
+        <article class="row" id="omat">
+          <div>
+            <p class="field">OMat24 · Model predictions</p>
+            <h2>Uncertainty benchmark for universal interatomic potentials</h2>
+          </div>
+          <div class="detail">
+            <p>The public subset contains about 3% of the OMat24 benchmark data used in this study. It includes energy and force predictions from multiple universal potentials, along with notebooks for calculating errors and uncertainty metrics.</p>
+            <div class="links">
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP/tree/main/Benchmark%20on%20Omat24">Browse the public subset</a>
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP/blob/main/Benchmark%20on%20Omat24/Uncertainty%20Quantification.ipynb">Uncertainty analysis notebook</a>
+            </div>
+          </div>
+        </article>
+        <article class="row" id="multicomponent">
+          <div>
+            <p class="field">Multicomponent alloys · Collaborative research</p>
+            <h2>Models and data for million-atom simulations</h2>
+          </div>
+          <div class="detail">
+            <p>This record accompanies large-scale simulations of multicomponent alloys. The file list provides individual downloads for the compressed datasets and model parameters.</p>
+            <div class="links">
+              <a href="https://doi.org/10.5281/zenodo.19187063">Dataset on Zenodo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span lang="en">Kai Liu · Atomistic Space</span>
+      <a href="/en/about/#contact">Contact</a>
+    </footer>
+  </body>
+</html>
