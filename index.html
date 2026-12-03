@@ -1,51 +1,76 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172324">
-  <meta name="description" content="Kai Liu 的原子尺度材料模拟项目，包括机器学习原子间势、不确定性量化与固液界面分析。">
-  <title>Atomistic Space · Kai Liu</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <a class="skip" href="#projects">跳到研究项目</a>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="./" lang="en"><i aria-hidden="true"></i>atomistic.space</a>
-      <nav aria-label="主导航"><a href="#projects">研究项目</a><a href="https://github.com/Kai-Liu-MSE">GitHub</a></nav>
-    </div>
-  </header>
-  <main>
-    <section class="hero">
-      <div class="wrap cover">
-        <div class="intro">
-          <p class="byline" lang="en">Kai Liu <span>/</span> Materials Science</p>
-          <h1 lang="en">Atomistic<br><em>Space</em></h1>
-          <p class="lede">从原子间相互作用到固液界面，探索材料模拟中的模型、数据与分析方法。</p>
-        </div>
-        <figure>
-          <img width="800" height="580" src="lattice.webp" alt="体心立方晶格示意图，绿色原子标出其中一个晶胞的体心。">
-          <figcaption><span class="swatch"></span>体心立方晶格 <span lang="en">/ BCC</span></figcaption>
-        </figure>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172324">
+    <meta name="description" content="刘凯的计算材料研究，涵盖界面力学、原子间势与模型可靠性。">
+    <title>Kai Liu | Atomistic Space</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#content">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/" lang="en"><i aria-hidden="true"></i>atomistic.space</a>
+        <nav aria-label="主导航" lang="en">
+          <a href="/" aria-current="page">Home</a>
+          <a href="/research/">Research</a>
+          <a href="/publications/">Publications</a>
+          <a href="/potentials/">Potentials</a>
+          <a href="/databases/">Databases</a>
+          <a href="/about/">About</a>
+        </nav>
       </div>
-    </section>
-    <section id="projects" class="wrap projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">研究项目</h2>
-      <article>
-        <div><p class="field">不确定性量化</p><h3><a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP">UQ-uMLIP</a></h3></div>
-        <p>通用机器学习原子间势的预测有多可靠？项目用 OMat24 数据比较模型集成的不确定性与实际误差，并提供纯钨和 MoNbTaW 合金的势函数。</p>
-      </article>
-      <article>
-        <div><p class="field">固液界面分析</p><h3><a href="https://github.com/Kai-Liu-MSE/interface-analyzer">interface-analyzer</a></h3></div>
-        <p>从分子动力学轨迹中识别固液界面，提取界面轮廓，再用毛细涨落法拟合其波动谱。支持 PTM、CSP 和 LOP 三种分析路径。</p>
-      </article>
-      <article>
-        <div><p class="field">原子间势开发</p><h3><a href="https://github.com/Kai-Liu-MSE/uf3_develop">uf3_develop</a></h3></div>
-        <p>面向表面能研究的 UF3 开发分支。在原有 B 样条势函数中引入局部原子密度，用 Python 和 ASE 测试环境依赖的相互作用项。</p>
-      </article>
-    </section>
-  </main>
-  <footer class="wrap"><span>Kai Liu</span><a href="https://orcid.org/0000-0001-9443-689X">ORCID</a></footer>
-</body>
+    </header>
+    <main id="content">
+      <section class="hero">
+        <div class="wrap cover">
+          <div>
+            <p class="byline">刘凯 · 计算材料科学</p>
+            <h1 lang="en">Kai <em>Liu</em></h1>
+            <p class="lede">我研究晶体中的界面如何承载应力、发生塑性变形，以及原子尺度模拟能多可靠地描述这些过程。</p>
+            <div class="links">
+              <a href="/research/">探索研究方向</a>
+              <a href="/about/">学术履历</a>
+            </div>
+          </div>
+          <figure>
+            <img src="/lattice.webp" alt="体心立方晶格，绿色标出一个晶胞的体心" width="800" height="580">
+            <figcaption><span class="swatch"></span>体心立方晶格 <span lang="en">/ BCC</span></figcaption>
+          </figure>
+        </div>
+      </section>
+      <div class="wrap sections">
+        <article class="row" id="approach">
+          <div>
+            <p class="field">研究理念</p>
+            <h2>从一个界面出发</h2>
+          </div>
+          <div class="detail">
+            <p>同样的载荷作用在不同取向的晶粒上，界面处可能产生很不一样的应力。我从这类具体问题出发，用能解析求解的模型辨认机制，再用分子动力学或实验结果检验它。</p>
+            <p>我也关心计算结果在什么条件下值得信任。对势函数，我比较不同模型对同一构型的预测；对固液界面，我检验轨迹长度、模型厚度和界面识别方式怎样影响测量。</p>
+          </div>
+        </article>
+        <article class="row" id="projects">
+          <div>
+            <p class="field">项目与工具</p>
+            <h2>公开的研究工具</h2>
+          </div>
+          <div class="detail">
+            <p>用 UQ-uMLIP 衡量势函数预测的分歧，用 interface-analyzer 从模拟轨迹中提取固液界面，或在 UF3 开发分支中测试局部密度对相互作用的影响。</p>
+            <div class="links">
+              <a href="https://github.com/Kai-Liu-MSE/UQ-uMLIP">UQ-uMLIP</a>
+              <a href="https://github.com/Kai-Liu-MSE/interface-analyzer">interface-analyzer</a>
+              <a href="https://github.com/Kai-Liu-MSE/uf3_develop">uf3_develop</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span lang="en">Kai Liu · Atomistic Space</span>
+      <a href="/about/#contact">联系我</a>
+    </footer>
+  </body>
 </html>

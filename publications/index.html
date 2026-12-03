@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172324">
+    <meta name="description" content="两篇 npj Computational Materials 论文的中文解读，以及界面力学与原子模拟的代表性成果。">
+    <title>Publications · Kai Liu | Atomistic Space</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#content">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/" lang="en"><i aria-hidden="true"></i>atomistic.space</a>
+        <nav aria-label="主导航" lang="en">
+          <a href="/">Home</a>
+          <a href="/research/">Research</a>
+          <a href="/publications/" aria-current="page">Publications</a>
+          <a href="/potentials/">Potentials</a>
+          <a href="/databases/">Databases</a>
+          <a href="/about/">About</a>
+        </nav>
+      </div>
+    </header>
+    <main id="content">
+      <section class="page-head">
+        <div class="wrap">
+          <h1 lang="en">Publications</h1>
+          <p>两篇 npj Computational Materials 论文的中文解读，以及界面力学与原子模拟的代表性成果。</p>
+        </div>
+      </section>
+      <div class="wrap sections">
+        <article class="paper" id="cfm">
+          <p class="field">npj Computational Materials · 2026</p>
+          <h2>怎样从固液界面的涨落中可靠地测出刚度？</h2>
+          <p class="citation" lang="en">Kai Liu, Douglas E. Spearot &amp; Damien Tourret. <cite>Reproducible capillary fluctuation analysis of solid-liquid interfaces for stiffness and anisotropy calculations.</cite></p>
+          <p>把模拟中的纯铝分成固相和液相，可以沿两相交界处画出一条起伏的轮廓。轮廓随时间的波动可用来推算界面刚度。但即使波动谱的线性拟合优度超过 0.97，改变拟合的波长范围，仍可能得到有系统偏差的刚度。</p>
+          <p>研究同时检查长波是否采样充分、短波是否还满足连续介质近似，并比较独立轨迹之间的差异。以约 86 Å 厚的模型为参照，在本文的纯铝测试条件下，约 24 Å 厚的条带也能复现相近的刚度与各向异性。不同取向的共存温度是否一致，为选择厚度提供了可检验的依据。</p>
+          <div class="links">
+            <a href="https://doi.org/10.1038/s41524-026-02350-0">期刊原文</a>
+            <a href="/databases/#al">轨迹与刚度表</a>
+            <a href="https://github.com/Kai-Liu-MSE/interface-analyzer">分析代码</a>
+          </div>
+        </article>
+        <article class="paper" id="uq">
+          <p class="field">npj Computational Materials · 12, 34 (2026)</p>
+          <h2>能否用模型之间的分歧预判原子间势的误差？</h2>
+          <p class="citation" lang="en">Kai Liu, Zixiong Wei, Wei Gao, Poulumi Dey, Marcel H. F. Sluiter &amp; Fei Shuang. <cite>Heterogeneous ensemble enables a universal uncertainty metric for atomistic foundation models.</cite></p>
+          <p>对同一个构型，让多个已经训练好的通用原子间势分别预测。研究将不同模型之间的分歧合成为不确定性指标 U。在 OMat24 的测试中，这个指标与真实预测误差的 Spearman 秩相关系数最高达到 0.86，可用来挑出值得优先复算的构型。</p>
+          <p>在纯钨案例中，保留约 4% 构型的 DFT 标签，其余使用通用模型的预测训练 ACE 势，就能在该研究的测试中接近使用全套 DFT 标签的精度。MoNbTaW 案例则检验了从通用势蒸馏数据来训练多元合金势的可行性。</p>
+          <div class="links">
+            <a href="https://doi.org/10.1038/s41524-025-01905-x">期刊原文</a>
+            <a href="/potentials/#w">纯钨模型与测试</a>
+            <a href="/databases/#omat">基准数据</a>
+          </div>
+        </article>
+        <section class="bibliography">
+          <h2>其他代表性成果</h2>
+          <ul>
+            <li><a href="https://doi.org/10.1016/j.actamat.2025.121100">珠光体的塑性各向异性与周期性双晶模型</a><small>Acta Materialia · 2025</small></li>
+            <li><a href="https://doi.org/10.1016/j.actamat.2025.120772">压力辅助烧结铜纳米颗粒的组织与力学各向异性</a><small>Acta Materialia · 2025 · 共同第一作者</small></li>
+            <li><a href="https://doi.org/10.1038/s41524-025-01599-1">结合主动学习与自动构型重构描述金属中的扩展缺陷</a><small>npj Computational Materials · 2025</small></li>
+            <li><a href="https://doi.org/10.1016/j.mtla.2024.102071">立方晶体倾斜晶界在静水与单轴载荷下的不相容应力</a><small>Materialia · 2024</small></li>
+            <li><a href="https://doi.org/10.1016/j.scriptamat.2023.115570">单轴加载下弹性双晶的最大不相容应力</a><small>Scripta Materialia · 2023</small></li>
+          </ul>
+          <div class="links">
+            <a href="https://scholar.google.com/citations?user=GaGeU0YAAAAJ">Google Scholar 论文列表</a>
+            <a href="https://orcid.org/0000-0001-9443-689X">ORCID</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span lang="en">Kai Liu · Atomistic Space</span>
+      <a href="/about/#contact">联系我</a>
+    </footer>
+  </body>
+</html>
